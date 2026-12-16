@@ -1,0 +1,83 @@
+version: 1
+
+owner:
+  fullName: ""
+  email: ""
+  phone: ""
+  city: ""
+  country: Chile
+  linkedinUrl: ""
+  githubUrl: ""
+  portfolioUrl: ""
+
+professionalSummary:
+  headline: ""
+  targetRoles:
+    - Full Stack Developer (Junior)
+  yearsOfExperience: 0
+
+experience:
+  - id: exp-001
+    company: ""
+    role: ""
+    startDate: "YYYY-MM"
+    endDate: "YYYY-MM or present"
+    location: ""
+    responsibilities:
+      - ""
+    achievements:
+      - text: ""
+        metric: ""
+        evidenceRefs:
+          - project-001
+
+projects:
+  - id: project-001
+    name: ""
+    role: ""
+    description: ""
+    technologies:
+      - ""
+    outcomes:
+      - ""
+    links:
+      repository: ""
+      demo: ""
+    evidence:
+      - type: repository
+        url: ""
+
+skills:
+  technical:
+    - name: Python
+      level: beginner
+      evidenceRefs:
+        - project-001
+    - name: FastAPI
+      level: beginner
+      evidenceRefs:
+        - project-001
+  soft:
+    - name: Communication
+      evidenceRefs:
+        - exp-001
+
+education:
+  - institution: ""
+    degree: ""
+    startDate: "YYYY-MM"
+    endDate: "YYYY-MM"
+
+certifications:
+  - name: ""
+    issuer: ""
+    issueDate: "YYYY-MM"
+    credentialUrl: ""
+
+languages: []
+
+honestyRules:
+  allowOnlyEvidenceBackedClaims: true
+  allowLearningIntentForMissingSkills: true
+  forbidInflatedSeniority: true
+  forbidUnverifiedMetrics: true

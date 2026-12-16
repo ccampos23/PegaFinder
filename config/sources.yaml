@@ -1,0 +1,64 @@
+version: 1
+
+runtime:
+  timezone: America/Santiago
+  schedule:
+    runTimes:
+      - "08:30"
+      - "18:00"
+    runMissedOnStartup: true
+
+digest:
+  channel: telegram
+  maxItems: 20
+  minimumScore: 72
+  doNotFillQuotaWithLowScore: true
+  sendEvenIfOnlyOneResult: true
+
+applicationPolicy:
+  requireUserApproval: true
+  dailyApplyCap: 10
+  idempotencyEnabled: true
+  directEmailPolicy:
+    enabled: true
+    requireExplicitEmailInJobPost: true
+    requireManualApproval: true
+    allowedDomains:
+      - "*.cl"
+      - "*.com"
+    blockedPatterns:
+      - "no-reply"
+      - "noreply"
+
+sources:
+  - id: gmail-job-alerts
+    type: email
+    enabled: true
+    provider: gmail
+    config:
+      labels:
+        - jobs/linkedin
+      query: "newer_than:2d"
+
+  - id: getonboard-public
+    type: public_web
+    enabled: false
+    config:
+      baseUrl: "https://www.getonbrd.com"
+      respectRobotsTxt: true
+      requestIntervalMs: 2000
+
+  - id: company-careers
+    type: company_pages
+    enabled: false
+    config:
+      companies: []
+
+compliance:
+  enforceTermsOfService: true
+  retryPolicy:
+    maxRetries: 3
+    backoffSeconds:
+      - 5
+      - 15
+      - 45

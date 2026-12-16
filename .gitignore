@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Local private overrides (never commit)
+config/*.local.yaml
+
+# Private internal guidance (do not publish)
+docs/ai-behavior.md
+
+# Runtime artifacts
+data/
+reports/
+logs/
+tmp/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

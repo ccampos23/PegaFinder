@@ -1,0 +1,52 @@
+version: 1
+
+targetRole:
+  id: full-stack-junior-php
+  title: Full Stack Developer (Junior) - PHP/Laravel
+  secondaryTitles:
+    - Backend Developer (Junior) - PHP/Laravel
+  locations:
+    - Santiago, Chile
+    - Concepcion, Chile
+  modalities:
+    - remote
+    - hybrid
+    - onsite
+
+searchProfile:
+  includeKeywords:
+    - full stack
+    - desarrollador full stack
+    - backend
+    - php
+    - laravel
+    - javascript
+    - vue
+    - nuxt
+    - sql
+    - mysql
+    - docker
+    - vps
+  excludeKeywords:
+    - senior
+    - sr
+    - lead
+    - principal
+    - staff
+    - manager
+    - architect
+
+scoring:
+  minimumScore: 72
+  preferredScore: 80
+  weights:
+    skills: 0.5
+    seniority: 0.2
+    location: 0.15
+    salary: 0.1
+    modality: 0.05
+
+selectionPolicy:
+  maxJobsPerDigest: 20
+  doNotFillQuotaWithLowScore: true
+  allowSingleResultDigest: true
