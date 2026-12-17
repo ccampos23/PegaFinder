@@ -65,7 +65,9 @@ def fetch_linkedin_job_alerts(label: str, max_emails: int = 30) -> list[JobAlert
     gmail_password = os.getenv("GMAIL_APP_PASSWORD", "").strip()
 
     if not gmail_user or not gmail_password:
-        raise RuntimeError("Set GMAIL_EMAIL and GMAIL_APP_PASSWORD in your environment.")
+        raise RuntimeError(
+            "Faltan variables de Gmail. Define GMAIL_EMAIL y GMAIL_APP_PASSWORD."
+        )
 
     socket.setdefaulttimeout(IMAP_TIMEOUT_SECONDS)
     client = imaplib.IMAP4_SSL(IMAP_HOST)

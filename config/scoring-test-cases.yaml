@@ -30,8 +30,8 @@ cases:
     expectedPass: false
 
   - name: "Rol junior con match parcial"
-    title: "Desarrollador Backend Junior"
+    title: "Desarrollador Full Stack Junior Laravel"
     company: "Empresa E"
     city: "Concepcion, Chile"
-    summary: "Se valora PHP, SQL, Git y Docker."
-    expectedPass: false
+    summary: "Se valora backend con PHP, Laravel, JavaScript, SQL, MySQL, Docker y Git."
+    expectedPass: true

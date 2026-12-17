@@ -1,0 +1,14 @@
+version: 1
+
+modules:
+  - name: "Test scoring"
+    command: "test-scoring --project-root ."
+
+  - name: "Fetch LinkedIn (10)"
+    command: "fetch-linkedin --project-root . --max-emails 10 --show-reviewed-limit 10"
+
+  - name: "Enviar digest fake (3 mensajes)"
+    command: "send-digest-test --project-root . --total-messages 3"
+
+  - name: "Procesar decisiones"
+    command: "process-decisions --project-root ."

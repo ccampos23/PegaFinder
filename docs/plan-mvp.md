@@ -140,3 +140,28 @@ La IA **no navega libremente** ni ejecuta acciones fuera de reglas. Se usa como 
 - Requiere aprobacion humana antes de enviar.
 - Guarda historial y metricas para iterar mejoras.
 - Puede reiniciar sin duplicar envios ni perder estado.
+
+## 9) Comandos de prueba utiles
+
+- Probar lectura de correos y scoring:
+  - `pegafinder fetch-linkedin --project-root . --max-emails 30 --show-reviewed-limit 10`
+- Probar criterios con casos simulados (sin Gmail):
+  - `pegafinder test-scoring --project-root .`
+- Probar mensaje de Telegram sin enviar:
+  - `pegafinder send-digest --project-root . --max-emails 30 --dry-run`
+- Probar envio de Telegram con datos fake (sin Gmail):
+  - `pegafinder send-digest-test --project-root . --dry-run --total-messages 3`
+- Escuchar clicks de botones de Telegram y guardarlos localmente:
+  - `pegafinder listen-buttons --project-root . --duration-seconds 120`
+- Procesar clicks y generar borradores de correo:
+  - `pegafinder process-decisions --project-root .`
+
+## 10) Dashboard local
+
+- Abrir dashboard grafico:
+  - `pegafinder dashboard --project-root .`
+- El dashboard incluye:
+  - estado general (digest, decisiones, borradores)
+  - ejecucion de modulos de prueba desde `config/dashboard_modules.yaml`
+  - escucha de botones con modo continuo seguro por ciclos
+  - consola en vivo para debug
